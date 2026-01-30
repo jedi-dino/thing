@@ -1,0 +1,41 @@
+{
+  "display": {
+    "width": 320,
+    "height": 480,
+    "rotation": 90,
+    "cycle_interval": 10
+  },
+  "printers": {
+    "prusa": {
+      "name": "Prusa",
+      "type": "prusa",
+      "ip": "prusa.local",
+      "api_key": "",
+      "enabled": true
+    },
+    "voron": {
+      "name": "Voron",
+      "type": "klipper",
+      "ip": "voron.local",
+      "port": 7125,
+      "moonraker_api_key": "8b0efd2753c5446da3fb222e61f0491f",
+      "enabled": true
+    },
+    "positron": {
+      "name": "Positron",
+      "type": "klipper",
+      "ip": "positron.local",
+      "port": 7125,
+      "moonraker_api_key": "",
+      "enabled": true
+    },
+    "bambu": {
+      "name": "Bambu Lab",
+      "type": "bambu",
+      "ip": "bambu.local",
+      "access_code": "",
+      "serial": "",
+      "enabled": true
+    }
+  }
+}
